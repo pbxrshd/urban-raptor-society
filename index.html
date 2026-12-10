@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Urban Raptor Society — Website concepts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f4f1ea; --card:#fbfaf6; --line:#ddd5c6; --ink:#17212b; --body:#3a4550; --muted:#66717b; --accent:#a8491a;
+  --serif:"Fraunces",Georgia,serif; --sans:"Work Sans",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+
+header{padding:72px 0 56px;border-bottom:1px solid var(--line)}
+.kicker{font-size:11px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);margin-bottom:22px;display:flex;align-items:center;gap:12px}
+.kicker::before{content:"";width:36px;height:1px;background:currentColor}
+h1{font-family:var(--serif);font-weight:340;color:var(--ink);font-size:clamp(38px,5.4vw,68px);line-height:1.04;letter-spacing:-.02em;max-width:16em}
+h1 em{color:var(--accent)}
+.intro{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;margin-top:34px;align-items:start}
+.intro p{font-size:18px;max-width:34em}
+.intro ul{list-style:none;font-size:14.5px;color:var(--muted);border-left:1px solid var(--line);padding-left:24px}
+.intro li{margin-bottom:8px}
+.intro li b{color:var(--ink);font-weight:500}
+
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:40px 36px;padding:64px 0 40px}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;transition:transform .45s cubic-bezier(.2,.7,.1,1),box-shadow .45s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -22px rgba(23,33,43,.35)}
+.shot{display:block;position:relative;background:#e6e0d4;padding:22px 22px 0;overflow:hidden;aspect-ratio:16/10.4}
+.browser{border-radius:7px 7px 0 0;overflow:hidden;box-shadow:0 10px 30px -12px rgba(23,33,43,.4);background:#fff;height:100%}
+.browser .bar{height:22px;background:#ebe7df;display:flex;align-items:center;gap:6px;padding:0 10px;border-bottom:1px solid #ddd6ca}
+.browser .bar i{width:8px;height:8px;border-radius:50%;background:#cfc6b6}
+.browser img{display:block;width:100%;transition:transform 1.2s cubic-bezier(.2,.7,.1,1)}
+.card:hover .browser img{transform:scale(1.025)}
+.shot.phone{display:flex;justify-content:center;align-items:flex-start;padding-top:26px}
+.phone-frame{width:46%;height:118%;border-radius:26px;background:#1c232b;padding:9px;box-shadow:0 14px 34px -14px rgba(23,33,43,.5)}
+.phone-frame img{display:block;width:100%;border-radius:18px;transition:transform 1.2s cubic-bezier(.2,.7,.1,1)}
+.card:hover .phone-frame img{transform:translateY(-2%)}
+.num{position:absolute;top:30px;right:32px;font-family:var(--serif);font-style:italic;font-size:15px;color:var(--ink);background:rgba(251,250,246,.9);border-radius:999px;padding:2px 12px;z-index:2}
+
+.body{padding:28px 30px 30px;display:flex;flex-direction:column;flex:1}
+.body h2{font-family:var(--serif);font-weight:380;color:var(--ink);font-size:30px;line-height:1.1;letter-spacing:-.01em}
+.tagline{font-family:var(--serif);font-style:italic;color:var(--accent);font-size:17px;margin:6px 0 14px}
+.body p{font-size:15.5px;margin-bottom:18px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.tags span{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:4px 11px}
+.swatches{display:flex;gap:6px;margin-bottom:24px;align-items:center;font-size:12.5px;color:var(--muted)}
+.swatches i{width:18px;height:18px;border-radius:50%;border:1px solid rgba(0,0,0,.12)}
+.swatches span{margin-left:6px}
+.actions{margin-top:auto;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:13px 22px;border-radius:999px;background:var(--ink);color:#fbfaf6;transition:background .3s,gap .3s}
+.btn:hover{background:var(--accent);gap:14px}
+.btn.ghost{background:none;color:var(--ink);border:1px solid var(--line)}
+.btn.ghost:hover{border-color:var(--ink);background:none}
+
+footer{border-top:1px solid var(--line);padding:30px 0 50px;font-size:13.5px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+
+@media (max-width:900px){
+  .intro{grid-template-columns:1fr;gap:28px}
+  .grid{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .wrap{padding:0 20px}
+  header{padding:48px 0 40px}
+  .body{padding:22px 22px 24px}
+  .shot{padding:14px 14px 0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="kicker">Urban Raptor Society · Website concepts</div>
+    <h1>Four directions for <em>one</em> landing page.</h1>
+    <div class="intro">
+      <p>Each concept uses the same structure and copy from the Society's site plan: seven main sections plus Donate, and a 13-part home page that moves visitors to learn, teach, survey, or give. What changes is the voice: type, colour, imagery, and motion.</p>
+      <ul>
+        <li><b>For review only.</b> These are design concepts, not the live site.</li>
+        <li>Photos, articles, contributors, and events are placeholders.</li>
+        <li>Links and forms inside the concepts are placeholders.</li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="grid">
+
+    <article class="card">
+      <a class="shot" href="website-concept-Editorial_light.html" aria-label="Open Editorial Light">
+        <span class="num">01</span>
+        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="thumbs/Editorial_light.jpg" alt="Editorial Light home page: a serif headline beside a framed photo of a Peregrine Falcon on a ledge above Chicago" loading="lazy"></div>
+      </a>
+      <div class="body">
+        <h2>Editorial Light</h2>
+        <div class="tagline">A natural-history field guide</div>
+        <p>A calm, print-inspired layout in forest green and paper. Classic serif headlines, photos framed like specimen plates with field-note captions, and a restrained, trustworthy tone suited to schools and partners.</p>
+        <div class="swatches"><i style="background:#1c3327"></i><i style="background:#f9faf0"></i><i style="background:#8b500b"></i><span>EB Garamond · Newsreader · Work Sans</span></div>
+        <div class="tags"><span>Light</span><span>Desktop</span></div>
+        <div class="actions"><a class="btn" href="website-concept-Editorial_light.html">Open concept →</a></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="shot phone" href="website-concept-Editorial_mobile_light.html" aria-label="Open Editorial Mobile">
+        <span class="num">02</span>
+        <div class="phone-frame"><img src="thumbs/Editorial_mobile_light.jpg" alt="Editorial Mobile home page on a phone: Report Sighting and Donate buttons under the header, then the headline and a Peregrine photo" loading="lazy"></div>
+      </a>
+      <div class="body">
+        <h2>Editorial Mobile</h2>
+        <div class="tagline">The field guide, in your pocket</div>
+        <p>The Editorial direction designed for phones first. Report a Sighting and Donate stay pinned under the header, and a bottom tab bar keeps the main sections one tap away. Best viewed on a phone or a narrow browser window.</p>
+        <div class="swatches"><i style="background:#1c3327"></i><i style="background:#f9faf0"></i><i style="background:#8b500b"></i><span>Same palette and type as Editorial Light</span></div>
+        <div class="tags"><span>Light</span><span>Mobile</span></div>
+        <div class="actions"><a class="btn" href="website-concept-Editorial_mobile_light.html">Open concept →</a></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="shot" href="website-concept-Urban_dark.html" aria-label="Open Urban Dark">
+        <span class="num">03</span>
+        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="thumbs/Urban_dark.jpg" alt="Urban Dark home page: bold uppercase headline 'Look up. Chicago is full of raptors.' in white and amber on navy, beside a night photo of a Peregrine" loading="lazy"></div>
+      </a>
+      <div class="body">
+        <h2>Urban Dark</h2>
+        <div class="tagline">Mission control for the city sky</div>
+        <p>A night-time, data-forward look: deep navy, amber highlights, and bold uppercase headlines. Telemetry-style labels and stat callouts make the Society's research feel live and technical, with an energy aimed at volunteers and younger audiences.</p>
+        <div class="swatches"><i style="background:#0b1326"></i><i style="background:#f59e0b"></i><i style="background:#93ccff"></i><span>Space Grotesk · Plus Jakarta Sans</span></div>
+        <div class="tags"><span>Dark</span><span>Desktop</span></div>
+        <div class="actions"><a class="btn" href="website-concept-Urban_dark.html">Open concept →</a></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="shot" href="website-concept-Cinematic_dusk.html" aria-label="Open Cinematic Dusk">
+        <span class="num">04</span>
+        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="thumbs/Cinematic_dusk.jpg" alt="Cinematic Dusk home page: a full-screen golden-hour photo of a Peregrine flying over the Chicago skyline and an Osprey on a cell-tower nest, with the headline 'Hawks, falcons, and eagles live among us.'" loading="lazy"></div>
+      </a>
+      <div class="body">
+        <h2>Cinematic Dusk</h2>
+        <div class="tagline">Golden hour over the skyline</div>
+        <p>A photographic, scroll-driven experience. The hero stays pinned while the photo deepens and a second caption rises, headings reveal line by line, and the Seasons section changes the sky, from hawk kettles in fall to snow in winter. Includes a light mode for everything below the fold.</p>
+        <div class="swatches"><i style="background:#141d27"></i><i style="background:#e5894a"></i><i style="background:#f3efe6"></i><span>Fraunces · Work Sans</span></div>
+        <div class="tags"><span>Dark + light</span><span>Desktop &amp; mobile</span><span>Scroll motion</span></div>
+        <div class="actions">
+          <a class="btn" href="website-concept-Cinematic_dusk.html?theme=dark">Open concept →</a>
+          <a class="btn ghost" href="website-concept-Cinematic_dusk.html?theme=light">Light mode</a>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Urban Raptor Society · Education and conservation of raptors in Chicago and the Midwest</span>
+    <span>Design concepts for discussion · 2026</span>
+  </div>
+</footer>
+
+</body>
+</html>

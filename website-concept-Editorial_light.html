@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Urban Raptor Society — Hawks, falcons, and eagles live among us</title>
+<!-- Google Fonts: EB Garamond, Newsreader & Work Sans -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS with Forms & Container Queries -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration Verbatim -->
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary-container": "#1c3327",
+            "secondary-fixed-dim": "#ffb876",
+            "on-secondary-container": "#774200",
+            "primary-fixed": "#cee9d7",
+            "surface-container": "#edefe5",
+            "error": "#ba1a1a",
+            "on-primary-fixed": "#082015",
+            "tertiary-container": "#541d03",
+            "secondary-container": "#ffb066",
+            "surface": "#f9faf0",
+            "tertiary": "#340d00",
+            "primary-fixed-dim": "#b2cdbc",
+            "surface-container-low": "#f3f4eb",
+            "on-secondary-fixed": "#2d1600",
+            "on-primary-fixed-variant": "#344c3f",
+            "surface-container-highest": "#e2e3da",
+            "on-error-container": "#93000a",
+            "outline-variant": "#c2c8c2",
+            "on-error": "#ffffff",
+            "surface-bright": "#f9faf0",
+            "on-primary": "#ffffff",
+            "error-container": "#ffdad6",
+            "tertiary-fixed": "#ffdbcd",
+            "on-background": "#191c17",
+            "inverse-on-surface": "#f0f2e8",
+            "secondary": "#8b500b",
+            "on-surface": "#191c17",
+            "outline": "#727973",
+            "on-secondary": "#ffffff",
+            "inverse-primary": "#b2cdbc",
+            "on-secondary-fixed-variant": "#6b3b00",
+            "surface-tint": "#4c6456",
+            "primary": "#061e13",
+            "on-tertiary-container": "#d3815f",
+            "on-tertiary": "#ffffff",
+            "on-primary-container": "#829c8c",
+            "background": "#f9faf0",
+            "surface-variant": "#e2e3da",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary-fixed": "#360f00",
+            "secondary-fixed": "#ffdcc0",
+            "surface-dim": "#d9dbd2",
+            "on-tertiary-fixed-variant": "#733518",
+            "inverse-surface": "#2e312b",
+            "surface-container-high": "#e7e9df",
+            "tertiary-fixed-dim": "#ffb598",
+            "on-surface-variant": "#424844"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "gutter-mobile": "1rem",
+            "margin": "3rem",
+            "margin-mobile": "1.25rem",
+            "gutter": "1.5rem",
+            "space-lg": "1.75rem",
+            "space-xl": "3rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "display-hero-mobile": ["EB Garamond"],
+            "label-meta": ["Work Sans"],
+            "label-lg": ["Work Sans"],
+            "label-md": ["Work Sans"],
+            "headline-md": ["EB Garamond"],
+            "headline-sm": ["EB Garamond"],
+            "display-hero": ["EB Garamond"],
+            "body-md": ["Newsreader"],
+            "body-lg": ["Newsreader"],
+            "headline-lg": ["EB Garamond"],
+            "body-sm": ["Newsreader"],
+            "caption-italic": ["Newsreader"],
+            "headline-lg-mobile": ["EB Garamond"]
+          },
+          "fontSize": {
+            "display-hero-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "label-meta": ["11px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "600" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "fontWeight": "500" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "fontWeight": "600" }],
+            "display-hero": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "body-md": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "body-lg": ["19px", { "lineHeight": "30px", "fontWeight": "400" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "caption-italic": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "0em", "fontWeight": "500" }]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    .archival-double-border {
+      border: 1px solid rgba(28, 51, 39, 0.18);
+      outline: 1px solid rgba(28, 51, 39, 0.12);
+      outline-offset: -4px;
+    }
+    .archival-hairline-b {
+      border-bottom: 1px solid rgba(28, 51, 39, 0.14);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed min-h-screen flex flex-col font-body-md text-body-md">
+<!-- 1. HEADER & UTILITY BAR (Shared TopNavBar Anchor) -->
+<header class="w-full bg-surface border-b border-outline-variant/30 sticky top-0 z-50">
+<!-- Utility Micro-Bar -->
+<div class="bg-surface-container-low border-b border-outline-variant/20 px-margin py-1">
+<div class="max-w-7xl mx-auto flex items-center justify-between text-label-meta font-label-meta uppercase tracking-wider text-on-surface-variant">
+<div class="flex items-center space-x-6">
+<span class="flex items-center gap-1.5 text-secondary">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+            Midwest Ornithological Telemetry &amp; Field Network
+          </span>
+<span class="hidden md:inline text-outline-variant">|</span>
+<span class="hidden md:inline font-caption-italic text-caption-italic text-on-surface-variant capitalize">Chicago Field Region &amp; Migratory Corridor</span>
+</div>
+<div class="flex items-center space-x-5">
+<a class="hover:text-primary transition-colors flex items-center gap-1" href="#report">
+<span class="material-symbols-outlined text-[14px]">flag</span> Report a Sighting
+          </a>
+<a class="hover:text-error transition-colors flex items-center gap-1 font-semibold text-tertiary-container" href="#raptor-help">
+<span class="material-symbols-outlined text-[14px]">help</span> Raptor Help (injured bird)
+          </a>
+<a class="hover:text-primary transition-colors hidden sm:flex items-center gap-1" href="#news">
+<span class="material-symbols-outlined text-[14px]">newspaper</span> News &amp; Stories
+          </a>
+<button aria-label="Search Field Archives" class="hover:text-primary transition-colors flex items-center gap-1 pl-2 border-l border-outline-variant/40">
+<span class="material-symbols-outlined text-[14px]">search</span> Search
+          </button>
+</div>
+</div>
+</div>
+<!-- Main Navigation Bar -->
+<div class="w-full max-w-7xl mx-auto px-margin flex flex-col">
+<div class="flex items-center justify-between py-4">
+<!-- Brand Wordmark Anchor -->
+<a class="flex items-center space-x-3 group" href="#">
+<div class="w-9 h-9 border border-primary/40 bg-surface-container flex items-center justify-center text-primary group-hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">explore</span>
+</div>
+<div class="flex flex-col">
+<span class="text-headline-sm font-headline-sm tracking-tight text-primary font-semibold leading-none">Urban Raptor Society</span>
+<span class="text-label-meta font-label-meta text-secondary tracking-widest uppercase text-[9px] mt-0.5">Ornithological Stewardship · Chicago</span>
+</div>
+</a>
+<!-- Desktop Navigation Links -->
+<nav class="hidden lg:flex items-center space-x-7 text-label-lg font-label-lg">
+<a class="text-on-surface-variant hover:text-primary pb-1 transition-colors" href="#about">About</a>
+<a class="text-on-surface-variant hover:text-primary pb-1 transition-colors" href="#meet-the-raptors">Meet the Raptors</a>
+<a class="text-on-surface-variant hover:text-primary pb-1 transition-colors" href="#educators">Education</a>
+<a class="text-on-surface-variant hover:text-primary pb-1 transition-colors" href="#research">Research &amp; Conservation</a>
+<a class="text-on-surface-variant hover:text-primary pb-1 transition-colors" href="#expert-voices">Expert Voices</a>
+<a class="text-on-surface-variant hover:text-primary pb-1 transition-colors" href="#survey">Get Involved</a>
+<a class="text-on-surface-variant hover:text-primary pb-1 transition-colors" href="#events">Events</a>
+</nav>
+<!-- Trailing Actions -->
+<div class="flex items-center space-x-3">
+<a class="hidden sm:inline-flex items-center justify-center px-3.5 py-1.5 border border-primary text-on-surface text-label-md font-label-md uppercase tracking-wide hover:bg-surface-container transition-all" href="#report">
+            Report a Sighting
+          </a>
+<a class="inline-flex items-center justify-center px-5 py-2 bg-primary-container text-surface text-label-lg font-label-lg uppercase tracking-wider hover:bg-surface-tint shadow-sm transition-all duration-150 active:scale-[0.99]" href="#donate">
+            Donate
+          </a>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<!-- 2. HERO SECTION -->
+<section class="relative bg-surface-container-low border-b border-outline-variant/30 overflow-hidden">
+<!-- Archival Grid Accent Overlay -->
+<div class="max-w-7xl mx-auto px-margin pt-14 pb-16 lg:py-24">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Left Editorial Column (7 cols) -->
+<div class="lg:col-span-7 flex flex-col space-y-6">
+<!--<div class="inline-flex items-center gap-2 self-start px-2.5 py-1 bg-surface-container border border-outline-variant/60 text-secondary text-label-meta font-label-meta uppercase tracking-widest">
+<span class="material-symbols-outlined text-[13px]">visibility</span>
+              Archival Field Registry · Series 2024
+            </div>-->
+<h1 class="text-display-hero font-display-hero text-primary tracking-tight">
+              Hawks, falcons, and eagles live among us.
+            </h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+              The Urban Raptor Society educates our community about the birds of prey that hunt, nest, and migrate through Chicago and the Midwest, and works to protect them.
+            </p>
+<div class="pt-3 flex flex-wrap items-center gap-4">
+<a class="px-6 py-3 bg-primary-container text-surface font-label-lg text-label-lg uppercase tracking-wider hover:bg-surface-tint transition-all shadow-sm flex items-center gap-2" href="#meet-the-raptors">
+<span>Meet the Raptors</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+<a class="px-6 py-3 border border-primary text-on-surface font-label-lg text-label-lg uppercase tracking-wider hover:bg-surface-container transition-all" href="#survey">
+                Get Involved
+              </a>
+</div>
+<!-- Archival Meta Annotation -->
+<div class="pt-6 border-t border-outline-variant/30 flex items-center gap-6 text-label-meta font-label-meta text-on-surface-variant">
+<span>EST. 2024 · CHICAGO CORRIDOR</span>
+<span class="text-outline-variant">/</span>
+<span>41.8781° N, 87.6298° W</span>
+<span class="text-outline-variant">/</span>
+<span class="text-secondary font-semibold">18 REGISTERED SPECIES</span>
+</div>
+</div>
+<!-- Right Visual Plate (5 cols) -->
+<div class="lg:col-span-5 relative">
+<div class="relative bg-surface p-3 archival-double-border shadow-sm">
+<div class="relative overflow-hidden aspect-[4/5] bg-surface-container">
+<img class="w-full h-full object-cover grayscale-[15%] contrast-[1.05]" data-alt="A majestic Peregrine Falcon perched with laser-focused intensity on a historic limestone Chicago skyscraper balustrade. In the soft-lit background, the Chicago River architecture and morning misty sky are rendered in earthy umber and muted stone tones. The lighting is crisp early morning daylight showcasing archival naturalist textures." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwHbql-DEQIpMWfuYAErmIq4VKLWNu9OtmxuuE_gAyHg1onxN3LS7Gs1eg9m8Z42k9NJ4zL_-0pIFxfb7xBOC_v9cqsXz2d1r_pTyGzTDaAByQ3Irue_8sXwZMG50sfp5zBQnWXQzotT8xhe4An7hA74joXF6P5Q6y3KlxsVLEvXlePzepjPB3d5CCuj9ZSzyzgurqTQODTYErOHhjkIdCeWvreyRUV0xNqVRwVxA"/>
+<div class="absolute bottom-0 inset-x-0 bg-primary-container/85 text-surface p-3 backdrop-blur-sm">
+<div class="flex justify-between items-center text-label-meta font-label-meta tracking-wider">
+<span>SPECIMEN OBS: PEREGRINE FALCON</span>
+<span class="font-caption-italic text-caption-italic italic">Falco peregrinus</span>
+</div>
+<p class="text-caption-italic font-caption-italic text-surface-dim mt-0.5 text-xs">Monitored pair perched above Loop transit grid, Chicago.</p>
+</div>
+</div>
+<div class="mt-2.5 flex justify-between items-center text-[10px] font-label-meta text-on-surface-variant px-1 uppercase tracking-wider">
+<span>PLATE NO. 04-A</span>
+<span>STATUS: NESTING RESIDENT</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. MISSION STATEMENT BAND -->
+<section class="bg-surface py-12 border-b border-outline-variant/30" id="about">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="bg-surface-container-low p-8 lg:p-12 border-l-4 border-secondary border-y border-r border-outline-variant/30 relative">
+<div class="max-w-4xl space-y-4">
+<span class="text-label-meta font-label-meta uppercase tracking-widest text-secondary font-semibold block">
+              Our mission
+            </span>
+<p class="text-headline-md font-headline-md text-primary leading-snug">
+              We focus on the education and conservation of raptors in the urban environment.
+            </p>
+<p class="text-body-lg font-body-lg text-on-surface-variant leading-relaxed">
+              From the Osprey nesting on a cell tower to the hawk perched above the expressway, raptors share Chicago. We help people notice them, understand them, and protect them.
+            </p>
+<div class="pt-2">
+<a class="inline-flex items-center gap-1.5 text-secondary font-label-lg text-label-lg uppercase tracking-wide hover:underline underline-offset-4" href="#about">
+                About the Society <span class="material-symbols-outlined text-[18px]">arrow_right_alt</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. WHAT WE DO (THREE PILLARS) -->
+<section class="py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="mb-10 text-center max-w-2xl mx-auto">
+<span class="text-label-meta font-label-meta uppercase tracking-widest text-secondary">Foundational Pillars</span>
+<h2 class="text-headline-lg font-headline-lg text-primary mt-1">Stewardship in Practice</h2>
+<div class="w-16 h-0.5 bg-secondary/40 mx-auto mt-3"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Pillar 1: Educate -->
+<div class="bg-surface-container-low p-8 border border-outline-variant/40 flex flex-col justify-between hover:border-primary/40 transition-colors">
+<div>
+<div class="w-10 h-10 border border-primary/20 bg-surface flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-[22px]">menu_book</span>
+</div>
+<span class="text-label-meta font-label-meta uppercase tracking-wider text-secondary">Pillar I</span>
+<h3 class="text-headline-sm font-headline-sm text-primary mt-1 mb-4">Educate</h3>
+<p class="text-body-md font-body-md text-on-surface-variant leading-relaxed">
+                We bring raptors into the classroom with lesson plans for elementary and middle schools and live bird programs with our partners at Wings and Talons.
+              </p>
+</div>
+<div class="pt-8 border-t border-outline-variant/30 mt-6">
+<a class="inline-flex items-center gap-1 text-label-md font-label-md uppercase tracking-wider text-primary font-semibold hover:text-secondary transition-colors" href="#educators">
+                Explore education →
+              </a>
+</div>
+</div>
+<!-- Pillar 2: Research -->
+<div class="bg-surface-container-low p-8 border border-outline-variant/40 flex flex-col justify-between hover:border-primary/40 transition-colors">
+<div>
+<div class="w-10 h-10 border border-primary/20 bg-surface flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-[22px]">biotech</span>
+</div>
+<span class="text-label-meta font-label-meta uppercase tracking-wider text-secondary">Pillar II</span>
+<h3 class="text-headline-sm font-headline-sm text-primary mt-1 mb-4">Research</h3>
+<p class="text-body-md font-body-md text-on-surface-variant leading-relaxed">
+                We study how raptors migrate through the urban landscape, where they spend the winter, and how to solve conflicts such as Osprey nests on cell towers.
+              </p>
+</div>
+<div class="pt-8 border-t border-outline-variant/30 mt-6">
+<a class="inline-flex items-center gap-1 text-label-md font-label-md uppercase tracking-wider text-primary font-semibold hover:text-secondary transition-colors" href="#research">
+                See our research →
+              </a>
+</div>
+</div>
+<!-- Pillar 3: Conserve -->
+<div class="bg-surface-container-low p-8 border border-outline-variant/40 flex flex-col justify-between hover:border-primary/40 transition-colors">
+<div>
+<div class="w-10 h-10 border border-primary/20 bg-surface flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-[22px]">shield</span>
+</div>
+<span class="text-label-meta font-label-meta uppercase tracking-wider text-secondary">Pillar III</span>
+<h3 class="text-headline-sm font-headline-sm text-primary mt-1 mb-4">Conserve</h3>
+<p class="text-body-md font-body-md text-on-surface-variant leading-relaxed">
+                We protect the places raptors breed and winter in Chicago and across the Midwest, and we turn survey data into action.
+              </p>
+</div>
+<div class="pt-8 border-t border-outline-variant/30 mt-6">
+<a class="inline-flex items-center gap-1 text-label-md font-label-md uppercase tracking-wider text-primary font-semibold hover:text-secondary transition-colors" href="#research">
+                Our conservation work →
+              </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. MEET THE RAPTORS TEASER -->
+<section class="py-space-xl bg-surface-container-low border-y border-outline-variant/30" id="meet-the-raptors">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+<div>
+<span class="text-label-meta font-label-meta uppercase tracking-widest text-secondary">Urban Taxa Field Guide</span>
+<h2 class="text-headline-lg font-headline-lg text-primary mt-1">Who's hunting over your neighborhood?</h2>
+<p class="text-body-md font-body-md text-on-surface-variant mt-2 max-w-2xl">
+              More birds of prey live in and pass through Chicago than most people realize. Get to know your raptor neighbors.
+            </p>
+</div>
+<div class="mt-4 md:mt-0">
+<a class="inline-flex items-center gap-1 text-label-lg font-label-lg uppercase tracking-wider text-secondary hover:text-on-secondary-container transition-colors font-semibold" href="#meet-the-raptors">
+              Explore the Raptor Field Guide →
+            </a>
+</div>
+</div>
+<!-- 6 Field Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Card 1: Peregrine Falcon -->
+<div class="bg-surface border border-outline-variant/40 p-4 flex flex-col justify-between hover:shadow-md transition-shadow group">
+<div>
+<div class="aspect-[4/3] bg-surface-container overflow-hidden mb-3.5 border border-outline-variant/30 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Close-up field observation of a Peregrine Falcon with alert dark eyes, slate blue mantle and barred chest feathers, resting on an urban ledge with downtown stone structures in warm neutral morning haze. Classical natural history magazine composition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBl3AhBCp4p52WppMM5ApZ6mjxEo5O22auXe9_XFNciLagfHVnD6eIaICcCOsvIyJx44m1wed8PFgo2IJH0owAih6yJZll2gkA6AIft8XxOIXXp-JZ4IgvL6BM8Rxxvf9ZypsPtu2L2ykxJTYFGc8MDYr_HGYq2b7unLH2-qZgz-sFPL6bn5Bca2rrOwFi2W2ctRIeGBWnPwjI_xWBsX_6_yRAJeynEnMfBhObcyCY"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 bg-surface/90 text-primary text-[10px] font-label-meta uppercase tracking-wider border border-outline-variant/40">
+                  Falconidae
+                </div>
+</div>
+<div class="flex items-baseline justify-between mb-1">
+<h3 class="text-headline-sm font-headline-sm text-primary">Peregrine Falcon</h3>
+<span class="text-caption-italic font-caption-italic text-on-surface-variant text-xs italic">Falco peregrinus</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+                The fastest animal on Earth, nesting on Chicago's high-rises and bridges.
+              </p>
+</div>
+<div class="mt-4 pt-3 border-t border-outline-variant/20 flex justify-between text-label-meta font-label-meta text-secondary">
+<span>STATUS: RESIDENT</span>
+<span>DOWNTOWN / BRIDGES</span>
+</div>
+</div>
+<!-- Card 2: Osprey -->
+<div class="bg-surface border border-outline-variant/40 p-4 flex flex-col justify-between hover:shadow-md transition-shadow group">
+<div>
+<div class="aspect-[4/3] bg-surface-container overflow-hidden mb-3.5 border border-outline-variant/30 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="An Osprey in flight with broad wings extended, carrying a freshly caught fish against the pale blue sky and distant shoreline trees of Lake Michigan. Warm naturalistic tones with rich deep green and golden ochre highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpCCWve8DZFWMbcTgejk0wIp_4ih7WBqw_u4rMIr2tudPhot8RhgYRT7bBozrTsv0suCh7ghF1rtcbuXH7zqJASjZceiy2JwRrO9NPa-szNJD6pAAAKVFRwOu2V3nzPHKTmFU0dyjhxoAvNS7mgWoJEpsYGcY7xU6JvyFPaWdtZBhXfu8O5H38wvq8JpXi-pJYvfU0Ju01cYZ2a51GmkLQhBx5JGf8fuUhDrWzrg4"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 bg-surface/90 text-primary text-[10px] font-label-meta uppercase tracking-wider border border-outline-variant/40">
+                  Pandionidae
+                </div>
+</div>
+<div class="flex items-baseline justify-between mb-1">
+<h3 class="text-headline-sm font-headline-sm text-primary">Osprey</h3>
+<span class="text-caption-italic font-caption-italic text-on-surface-variant text-xs italic">Pandion haliaetus</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+                A fish-hunting specialist that sometimes builds its nest on cell towers.
+              </p>
+</div>
+<div class="mt-4 pt-3 border-t border-outline-variant/20 flex justify-between text-label-meta font-label-meta text-secondary">
+<span>STATUS: BREEDING</span>
+<span>LAKEWAYS / TOWERS</span>
+</div>
+</div>
+<!-- Card 3: Red-tailed Hawk -->
+<div class="bg-surface border border-outline-variant/40 p-4 flex flex-col justify-between hover:shadow-md transition-shadow group">
+<div>
+<div class="aspect-[4/3] bg-surface-container overflow-hidden mb-3.5 border border-outline-variant/30 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A Red-tailed Hawk perched stoically on a highway light stanchion near Chicago expressway ramps, with rust-orange tail glowing in afternoon autumn sunlight. Authentic field documentation style with warm parchment palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIzXgnHncC12KNcdYBC5P6uidzOurcQ-9UGQ802HW8Y6WPF0Sx0bCatWQ7Qex2vzfo0aHtzIJSC9eL75DzVDcfS_FxcfPPSCn8f1Qo7Ox4OHJBRX_ZW6HRXuMpejBjnyYQI3HaR-hRfyHStzl7_X8Le37C39O0v7H5YI2OuMTasEztmaLK1N0HANJvgjYi3QXAHPiDABd8Y3BAZLIFnhw5sGoEjAn-wGkah90e_Tk"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 bg-surface/90 text-primary text-[10px] font-label-meta uppercase tracking-wider border border-outline-variant/40">
+                  Accipitridae
+                </div>
+</div>
+<div class="flex items-baseline justify-between mb-1">
+<h3 class="text-headline-sm font-headline-sm text-primary">Red-tailed Hawk</h3>
+<span class="text-caption-italic font-caption-italic text-on-surface-variant text-xs italic">Buteo jamaicensis</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+                The hawk you're most likely to see perched on a light pole beside the expressway.
+              </p>
+</div>
+<div class="mt-4 pt-3 border-t border-outline-variant/20 flex justify-between text-label-meta font-label-meta text-secondary">
+<span>STATUS: YEAR-ROUND</span>
+<span>CORRIDORS &amp; PARKS</span>
+</div>
+</div>
+<!-- Card 4: Broad-winged Hawk -->
+<div class="bg-surface border border-outline-variant/40 p-4 flex flex-col justify-between hover:shadow-md transition-shadow group">
+<div>
+<div class="aspect-[4/3] bg-surface-container overflow-hidden mb-3.5 border border-outline-variant/30 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Broad-winged Hawk soaring with thermal thermoclines over the wooded edges of Chicago suburbs during autumn migration, banded tail visible under warm diffuse sunlight. Scientific archival color rendering." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvweAQKMxzDPBb6u9aDAMLS3YjBBbQ-zCtqGD4F9EswPhMuIpyJbCePVuO3qYCvJ2aSVGyPVyxCLvwTlMaGbe94UK4O5p-QUzzMAZgTDvGNDyaspxtDnfiBHfjMbwSgUbbS_wSYYY10oRqSDqISsYWMZpKsF21NMPrMTEgD5rv34IBQ2kK2wcrmeHjX3dXyQTwaF4zmkM4-EaorRZszyHgrwNevie66MtnMaRvFrg"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 bg-surface/90 text-primary text-[10px] font-label-meta uppercase tracking-wider border border-outline-variant/40">
+                  Accipitridae
+                </div>
+</div>
+<div class="flex items-baseline justify-between mb-1">
+<h3 class="text-headline-sm font-headline-sm text-primary">Broad-winged Hawk</h3>
+<span class="text-caption-italic font-caption-italic text-on-surface-variant text-xs italic">Buteo platypterus</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+                A fall migrant that rides rising air in swirling flocks, called kettles, over the region.
+              </p>
+</div>
+<div class="mt-4 pt-3 border-t border-outline-variant/20 flex justify-between text-label-meta font-label-meta text-secondary">
+<span>STATUS: FALL MIGRANT</span>
+<span>LAKE MICH. KETTLES</span>
+</div>
+</div>
+<!-- Card 5: Bald Eagle -->
+<div class="bg-surface border border-outline-variant/40 p-4 flex flex-col justify-between hover:shadow-md transition-shadow group">
+<div>
+<div class="aspect-[4/3] bg-surface-container overflow-hidden mb-3.5 border border-outline-variant/30 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="An adult Bald Eagle with sharp yellow beak and immaculate white head perched in a bare sycamore tree overlooking the Calumet industrial waterways on an overcast winter day. Archival field guide atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIGPH63ic8c6OvJzsh4Wo0v5Y4TdeWlG82rB_6LTbFkOv4XCvcNR6lM2YIE8HMUwEhtm6sxVLDC4u4Vy2KBKeOp5WjW7KrJnitfMAQBIIIf3MI2ee3RDhJVyT8hJsNIahhkwJ6IlGIt1ScAJQjRpVMybkwLXI2xU1Us05r0AgV6pWcx9A27LF_O3-d7NB-25SbZzy3zx0IudgIRFrS_4zMgLfTT__nvySUQ5W9_2U"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 bg-surface/90 text-primary text-[10px] font-label-meta uppercase tracking-wider border border-outline-variant/40">
+                  Accipitridae
+                </div>
+</div>
+<div class="flex items-baseline justify-between mb-1">
+<h3 class="text-headline-sm font-headline-sm text-primary">Bald Eagle</h3>
+<span class="text-caption-italic font-caption-italic text-on-surface-variant text-xs italic">Haliaeetus leucocephalus</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+                Our national bird, back from the brink and increasingly seen around Chicago.
+              </p>
+</div>
+<div class="mt-4 pt-3 border-t border-outline-variant/20 flex justify-between text-label-meta font-label-meta text-secondary">
+<span>STATUS: RECOVERED / WINTER</span>
+<span>CALUMET &amp; RIVER CORRIDORS</span>
+</div>
+</div>
+<!-- Card 6: Cooper's Hawk -->
+<div class="bg-surface border border-outline-variant/40 p-4 flex flex-col justify-between hover:shadow-md transition-shadow group">
+<div>
+<div class="aspect-[4/3] bg-surface-container overflow-hidden mb-3.5 border border-outline-variant/30 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A Cooper's Hawk with bright reddish-orange eyes and rounded tail feathers perched alertly atop a timber garden fence in an urban Chicago neighborhood courtyard. Rich natural palette and sharp specimen detail." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBFyxT3GDxKtZ-AWmNdNivcmalPGXilKwiJqtcjYjDodvr-KQcY4SzVe3D6PnAHMBOp-XSa6nti3TKYUagGJCGW1gEJoM5ZpNii6KHCJekr1UxO1k7MfmXuf8Ei6gQyZmVpNg73RK1nVrukASjVbDrCyJkCICVR5IZdGxNAo2jKAG6tAWo7gakWnefz0aKwEPXJSKSKMblwYJ6tzup9-XTYIaNY4l5vzKbFjngVxQ"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 bg-surface/90 text-primary text-[10px] font-label-meta uppercase tracking-wider border border-outline-variant/40">
+                  Accipitridae
+                </div>
+</div>
+<div class="flex items-baseline justify-between mb-1">
+<h3 class="text-headline-sm font-headline-sm text-primary">Cooper's Hawk</h3>
+<span class="text-caption-italic font-caption-italic text-on-surface-variant text-xs italic">Accipiter cooperii</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+                A backyard bird-feeder visitor with a hunter's agility.
+              </p>
+</div>
+<div class="mt-4 pt-3 border-t border-outline-variant/20 flex justify-between text-label-meta font-label-meta text-secondary">
+<span>STATUS: RESIDENT BREEDER</span>
+<span>URBAN NEIGHBORHOODS</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. FEATURED PROJECT: CELL TOWER OSPREYS -->
+<section class="py-space-xl bg-surface" id="research">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="bg-surface-container p-8 lg:p-12 archival-double-border">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+<div class="lg:col-span-7 space-y-4">
+<span class="text-label-meta font-label-meta uppercase tracking-widest text-secondary font-semibold">Featured research</span>
+<h2 class="text-headline-lg font-headline-lg text-primary">When Ospreys choose cell towers</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant leading-relaxed">
+                Ospreys love a tall, open perch near water, and cell towers fit the bill. But nests on towers can create problems for both the birds and the people who maintain the equipment. We're researching safe, practical solutions, such as alternative nesting platforms, that work for Ospreys and tower operators alike.
+              </p>
+<div class="pt-4">
+<a class="inline-flex items-center gap-2 px-5 py-2.5 bg-primary-container text-surface text-label-lg font-label-lg uppercase tracking-wider hover:bg-surface-tint transition-all" href="#research">
+                  Learn about the project <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="lg:col-span-5">
+<div class="bg-surface p-3 border border-outline-variant/50">
+<div class="aspect-[16/11] bg-surface-container-high overflow-hidden border border-outline-variant/30">
+<img class="w-full h-full object-cover" data-alt="An Osprey nest constructed from large dry branches securely balanced on an engineered cellular communications relay tower against an expansive midwestern sky. Technical ornithological documentation aesthetic with deep forest umber tones and natural paper textures." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBouoSDxwonSlA8QaqfuenGz9PxOaIZ6Uqnek9lvU6lh4TuFcKsDi9nNfEU6Qp1_hP0D4FyQnGnTccxZDgs6vz7bj89YXdMdcEUzjxyuf1Zv57EY4R5gi9WCW1fUrPgFcFu5mJo5yjpoe-9tLEiq4zzr0f7_wHVuELovy2Y-jFHH9woDBMR-56ztp9G0iOmSA2txq-QmmLHx4mdHmWVnVIvxuOVzbh44pbO0PBotYw"/>
+</div>
+<div class="mt-2 text-caption-italic font-caption-italic text-xs text-on-surface-variant flex justify-between">
+<span>Field Study: Coexistence &amp; Mitigation</span>
+<span>Project Ref #OSP-24-IL</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. FROM OUR EXPERTS (EXPERT VOICES) -->
+<section class="py-space-xl bg-surface border-t border-outline-variant/30" id="expert-voices">
+<div class="max-w-7xl mx-auto px-margin">
+<!-- Section Header -->
+<div class="max-w-3xl mb-12">
+<span class="text-label-meta font-label-meta uppercase tracking-widest text-secondary font-semibold">Expert voices</span>
+<h2 class="text-headline-lg font-headline-lg text-primary mt-1">Insight from the people who know raptors best</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant mt-2 leading-relaxed">
+          Our members include biologists, researchers, rehabilitators, and educators with decades in the field. Here's what they're seeing and thinking about.
+        </p>
+</div>
+<!-- Articles Grid: 1 Featured (7 cols) + 2 Stacked Recent (5 cols) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch mb-12">
+<!-- Featured Article Card -->
+<article class="lg:col-span-7 bg-surface-container-low border border-outline-variant/40 p-6 sm:p-7 flex flex-col justify-between hover:border-primary/40 transition-colors">
+<div>
+<div class="relative aspect-[16/10] bg-surface-container overflow-hidden mb-6 border border-outline-variant/30">
+<img alt="A wild peregrine falcon perched high on a Chicago skyscraper cornice with skyline in background, natural lighting, documentary editorial wildlife photography" class="w-full h-full object-cover grayscale-[10%] hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBICltKJ4MOI3Eo_jnFB0FRnstbs08-5y-0m0JcIg40iyqR1-ht9sP5M0mrS4aoKAIBEO90ZUVxq6UPf2yXmkhT2Zc3FXklISRlq2moOsyMSw24hBafE_kQTTW83kRGSSU2fL27ZNlRfO1YT0u4g48_tsAbInV-Zv1NoQSUhurelsOVP0NsIyZdzZT-Sck0HufhADppPi-6oeBUtHxeFxSwbHaXsa79BZap_rcl3vE"/>
+<div class="absolute top-3 left-3 px-2.5 py-1 bg-surface/95 text-primary text-label-meta font-label-meta uppercase tracking-widest border border-outline-variant/40">
+              Urban Ecology
+            </div>
+</div>
+<div class="flex items-center gap-3 text-label-meta font-label-meta text-on-surface-variant mb-2">
+<span>OCTOBER 12, 2024</span>
+<span class="text-outline-variant">·</span>
+<span>8 MIN READ</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-primary hover:text-secondary transition-colors leading-snug mb-3">
+<a href="#article-urban-eyrie">The Urban Eyrie: How Chicago's High-Rises Became Peregrine Sanctuary</a>
+</h3>
+<p class="text-body-md font-body-md text-on-surface-variant leading-relaxed mb-6">
+            Tracing thirty years of downtown nesting data reveals how concrete ledges and thermal updrafts mirror natural river bluffs.
+          </p>
+</div>
+<div class="pt-5 border-t border-outline-variant/30 flex items-center gap-3.5">
+<img alt="Editorial documentary headshot of Dr. Elena Rostova" class="w-12 h-12 rounded-full object-cover border border-outline-variant/50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDud13CmLYKR4wwNQf1bv7lrbL_-NpqXDFXoBGRf1WgFyC9V3xBvrgIeEvBawEYDLPNfEnhN1LyYOJRtu9AKcIL1fydTGT9qCfFKJjvKTsi4wrK90aG17dcTUNYXToLsSd48iqN54fWyWPiVw8SSsGaUSuUBmHDYNf1ahy18VsmJGneH4fI2sbF_4ixhfEF6M9N4MmUm-1-HNjgoypMrfluaRxrETOQgxm2GTzazR8"/>
+<div class="flex flex-col">
+<span class="font-headline-sm text-base text-primary font-semibold leading-tight">Dr. Elena Rostova</span>
+<span class="text-caption-italic font-caption-italic text-xs text-on-surface-variant">Raptor biologist, 25 years with the Illinois Ornithological Survey</span>
+</div>
+</div>
+</article>
+<!-- Two Recent Articles Stacked -->
+<div class="lg:col-span-5 flex flex-col gap-6">
+<!-- Recent Article 1 -->
+<article class="bg-surface-container-low border border-outline-variant/40 p-6 flex flex-col justify-between flex-1 hover:border-primary/40 transition-colors">
+<div>
+<div class="flex items-center justify-between text-label-meta font-label-meta mb-2">
+<span class="text-secondary font-semibold uppercase tracking-wider">Conservation &amp; Policy</span>
+<span class="text-on-surface-variant">5 MIN READ</span>
+</div>
+<h4 class="text-headline-sm font-headline-sm text-primary hover:text-secondary transition-colors leading-snug mb-3">
+<a href="#article-cell-towers">Cell Tower Nest Platforms: Engineering Coexistence</a>
+</h4>
+<p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">
+              Balancing cellular infrastructure and avian conservation through custom retrofitted eyrie brackets and safe nesting perches.
+            </p>
+</div>
+<div class="pt-4 mt-4 border-t border-outline-variant/20 flex items-center justify-between text-label-meta font-label-meta">
+<span class="text-primary font-medium">Marcus Vance, P.E. &amp; Avian Field Specialist</span>
+<span class="text-on-surface-variant">SEP 28, 2024</span>
+</div>
+</article>
+<!-- Recent Article 2 -->
+<article class="bg-surface-container-low border border-outline-variant/40 p-6 flex flex-col justify-between flex-1 hover:border-primary/40 transition-colors">
+<div>
+<div class="flex items-center justify-between text-label-meta font-label-meta mb-2">
+<span class="text-secondary font-semibold uppercase tracking-wider">Migration &amp; Telemetry</span>
+<span class="text-on-surface-variant">6 MIN READ</span>
+</div>
+<h4 class="text-headline-sm font-headline-sm text-primary hover:text-secondary transition-colors leading-snug mb-3">
+<a href="#article-thermal-corridors">Lake Michigan Thermal Corridors During Fall Hawk Watch</a>
+</h4>
+<p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">
+              How shoreline updrafts shape the flight trajectories of migrating accipiters, buteos, and falcons on their seasonal journeys.
+            </p>
+</div>
+<div class="pt-4 mt-4 border-t border-outline-variant/20 flex items-center justify-between text-label-meta font-label-meta">
+<span class="text-primary font-medium">Sarah Chen-O'Brien</span>
+<span class="text-on-surface-variant">SEP 15, 2024</span>
+</div>
+</article>
+</div>
+</div>
+<!-- Contributor Strip -->
+<div class="bg-surface-container-low p-6 sm:p-8 border border-outline-variant/40">
+<div class="text-label-meta font-label-meta uppercase tracking-widest text-secondary font-semibold mb-6">
+          Featured Field Contributors &amp; Specialists
+        </div>
+<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6">
+<!-- Contributor 1 -->
+<a class="flex flex-col items-center text-center group" href="#contributors">
+<img alt="Dr. Elena Rostova" class="w-16 h-16 rounded-full object-cover border border-outline-variant/50 mb-2.5 group-hover:border-primary transition-colors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDud13CmLYKR4wwNQf1bv7lrbL_-NpqXDFXoBGRf1WgFyC9V3xBvrgIeEvBawEYDLPNfEnhN1LyYOJRtu9AKcIL1fydTGT9qCfFKJjvKTsi4wrK90aG17dcTUNYXToLsSd48iqN54fWyWPiVw8SSsGaUSuUBmHDYNf1ahy18VsmJGneH4fI2sbF_4ixhfEF6M9N4MmUm-1-HNjgoypMrfluaRxrETOQgxm2GTzazR8"/>
+<span class="font-headline-sm text-base text-primary font-semibold group-hover:text-secondary transition-colors leading-tight">Dr. Elena Rostova</span>
+<span class="text-caption-italic font-caption-italic text-xs text-on-surface-variant mt-0.5">Senior Raptor Biologist</span>
+</a>
+<!-- Contributor 2 -->
+<a class="flex flex-col items-center text-center group" href="#contributors">
+<div class="w-16 h-16 rounded-full bg-surface-container-highest border border-outline-variant/50 mb-2.5 flex items-center justify-center text-primary group-hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-[24px]">engineering</span>
+</div>
+<span class="font-headline-sm text-base text-primary font-semibold group-hover:text-secondary transition-colors leading-tight">Marcus Vance</span>
+<span class="text-caption-italic font-caption-italic text-xs text-on-surface-variant mt-0.5">Avian Habitat Engineer</span>
+</a>
+<!-- Contributor 3 -->
+<a class="flex flex-col items-center text-center group" href="#contributors">
+<div class="w-16 h-16 rounded-full bg-surface-container-highest border border-outline-variant/50 mb-2.5 flex items-center justify-center text-primary group-hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-[24px]">explore</span>
+</div>
+<span class="font-headline-sm text-base text-primary font-semibold group-hover:text-secondary transition-colors leading-tight">Sarah Chen-O'Brien</span>
+<span class="text-caption-italic font-caption-italic text-xs text-on-surface-variant mt-0.5">Lead Migration Counter</span>
+</a>
+<!-- Contributor 4 -->
+<a class="flex flex-col items-center text-center group" href="#contributors">
+<div class="w-16 h-16 rounded-full bg-surface-container-highest border border-outline-variant/50 mb-2.5 flex items-center justify-center text-primary group-hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-[24px]">school</span>
+</div>
+<span class="font-headline-sm text-base text-primary font-semibold group-hover:text-secondary transition-colors leading-tight">Dr. Julian Sterling</span>
+<span class="text-caption-italic font-caption-italic text-xs text-on-surface-variant mt-0.5">Urban Ecology Fellow</span>
+</a>
+<!-- Contributor 5 -->
+<a class="flex flex-col items-center text-center group" href="#contributors">
+<div class="w-16 h-16 rounded-full bg-surface-container-highest border border-outline-variant/50 mb-2.5 flex items-center justify-center text-primary group-hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-[24px]">health_and_safety</span>
+</div>
+<span class="font-headline-sm text-base text-primary font-semibold group-hover:text-secondary transition-colors leading-tight">Claire Moreau</span>
+<span class="text-caption-italic font-caption-italic text-xs text-on-surface-variant mt-0.5">Raptor Rehabilitation Specialist</span>
+</a>
+</div>
+</div>
+<!-- Link at bottom -->
+<div class="mt-8 text-center">
+<a class="inline-flex items-center gap-1.5 text-label-lg font-label-lg uppercase tracking-wider text-secondary hover:text-on-secondary-container transition-colors font-semibold" href="#expert-voices">
+          Read all articles →
+        </a>
+</div>
+</div>
+</section>
+<!-- 8. URBAN RAPTOR SURVEY CALL TO ACTION -->
+<section class="py-space-xl bg-surface-container-low border-y border-outline-variant/30" id="survey">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="max-w-3xl mb-12">
+<span class="text-label-meta font-label-meta uppercase tracking-widest text-secondary">Community Science Initiative</span>
+<h2 class="text-headline-lg font-headline-lg text-primary mt-1">Be our eyes on the sky</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant mt-3 leading-relaxed">
+            Join the Urban Raptor Survey and help us map where raptors breed across the Chicago region. No experience needed; we'll train you. Every nest you record helps us protect these birds.
+          </p>
+</div>
+<!-- 3 Clear Steps -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+<div class="bg-surface p-6 border-t-2 border-secondary border-x border-b border-outline-variant/40">
+<span class="text-display-hero-mobile font-display-hero-mobile text-secondary/40 font-serif leading-none block mb-2">01</span>
+<h3 class="text-headline-sm font-headline-sm text-primary mb-2">Sign up</h3>
+<p class="text-body-md font-body-md text-on-surface-variant">
+              Sign up and complete a short training session covering urban nest identification protocols.
+            </p>
+</div>
+<div class="bg-surface p-6 border-t-2 border-secondary border-x border-b border-outline-variant/40">
+<span class="text-display-hero-mobile font-display-hero-mobile text-secondary/40 font-serif leading-none block mb-2">02</span>
+<h3 class="text-headline-sm font-headline-sm text-primary mb-2">Watch</h3>
+<p class="text-body-md font-body-md text-on-surface-variant">
+              Watch a nest or area near you during breeding season, recording behaviors and fledgling activity.
+            </p>
+</div>
+<div class="bg-surface p-6 border-t-2 border-secondary border-x border-b border-outline-variant/40">
+<span class="text-display-hero-mobile font-display-hero-mobile text-secondary/40 font-serif leading-none block mb-2">03</span>
+<h3 class="text-headline-sm font-headline-sm text-primary mb-2">Report</h3>
+<p class="text-body-md font-body-md text-on-surface-variant">
+              Report what you see through our simple online form to feed the regional conservation database.
+            </p>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-6 pt-2">
+<a class="px-7 py-3 bg-secondary text-surface text-label-lg font-label-lg uppercase tracking-wider hover:bg-on-secondary-container transition-all shadow-sm" href="#survey">
+            Join the survey
+          </a>
+<a class="text-label-lg font-label-lg uppercase tracking-wide text-primary font-semibold hover:text-secondary flex items-center gap-1" href="#report">
+            Spotted a nest? Report a sighting →
+          </a>
+</div>
+</div>
+</section>
+<!-- 9. FOR EDUCATORS -->
+<section class="py-space-xl bg-surface" id="educators">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-6 space-y-6">
+<div>
+<span class="text-label-meta font-label-meta uppercase tracking-widest text-secondary">Classrooms &amp; Curricula</span>
+<h2 class="text-headline-lg font-headline-lg text-primary mt-1">Bring raptors to your classroom</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant mt-3 leading-relaxed">
+                Free lesson plans and activities built for elementary and middle school students, plus live raptor programs that let students see a hawk or owl up close.
+              </p>
+</div>
+<!-- Feature List -->
+<ul class="space-y-4 border-y border-outline-variant/30 py-5">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-0.5 text-[20px]">check_circle</span>
+<div>
+<strong class="font-semibold text-primary font-headline-sm text-lg">Grade-level lesson plans</strong>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Tailored units for K–2, 3–5, and 6–8 spanning avian biology, urban food webs, and math.</p>
+</div>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-0.5 text-[20px]">check_circle</span>
+<div>
+<strong class="font-semibold text-primary font-headline-sm text-lg">Live bird demonstrations with Wings and Talons</strong>
+<p class="text-body-sm font-body-sm text-on-surface-variant">In-person avian education bringing licensed handlers and non-releasable raptors into auditoriums.</p>
+</div>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-0.5 text-[20px]">check_circle</span>
+<div>
+<strong class="font-semibold text-primary font-headline-sm text-lg">Field trips and guided hawk watches</strong>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Experiential outdoor observation expeditions along Lake Michigan and local nature preserves.</p>
+</div>
+</li>
+</ul>
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<a class="px-6 py-3 bg-primary-container text-surface text-label-lg font-label-lg uppercase tracking-wider hover:bg-surface-tint transition-all" href="#educators">
+                Browse classroom resources
+              </a>
+<a class="px-6 py-3 border border-primary text-primary text-label-lg font-label-lg uppercase tracking-wider hover:bg-surface-container transition-all" href="#educators">
+                Book a live program
+              </a>
+</div>
+</div>
+<!-- Classroom Illustrated Card -->
+<div class="lg:col-span-6">
+<div class="bg-surface-container p-6 border border-outline-variant/40">
+<div class="aspect-[4/3] bg-surface overflow-hidden border border-outline-variant/30 mb-4">
+<img class="w-full h-full object-cover" data-alt="Elementary students in a bright school library observing a licensed raptor handler holding an Eastern Screech Owl with great reverence, accompanied by specimen guides and botanical field notebooks. Natural light and warm tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVnm2VHS8qCabKRRa9mbXBelF2Froy9HiaEl9AfK-AzwqaJNbgZZeGswPxs4XAvX_TvzvPEQ_ezFhtfWS4W7XiSqcFGD1O52mIQSMTNdKq5zpbN9v36_UL5M9DJQ3d-ttgRIav_452_jG09_4pg700AqY1ZQc4H8IoolnFRjALQuY_lRXo33-iepu0PH3lN37sMAHahTmkvh3Erf-u5quwX7hdlvPlFDWkycdad2E"/>
+</div>
+<div class="p-3 bg-surface border border-outline-variant/30">
+<div class="flex items-center justify-between text-label-meta font-label-meta uppercase tracking-wider text-secondary">
+<span>Educational Partner Spotlight</span>
+<span>Curriculum Code: UR-ED-01</span>
+</div>
+<p class="text-caption-italic font-caption-italic text-on-surface-variant mt-1">
+                  In partnership with Wings and Talons 501(c)(3) providing accredited non-releasable raptor ambassadors.
+                </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 10. SEASONS OF URBAN RAPTORS -->
+<section class="py-space-xl bg-surface-container-low border-y border-outline-variant/30" id="seasons">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+<div>
+<span class="text-label-meta font-label-meta uppercase tracking-widest text-secondary">Phenology &amp; Migration</span>
+<h2 class="text-headline-lg font-headline-lg text-primary mt-1">A year of raptors in Chicago</h2>
+</div>
+<div class="mt-4 md:mt-0">
+<a class="inline-flex items-center gap-1 text-label-lg font-label-lg uppercase tracking-wider text-secondary hover:text-on-secondary-container transition-colors font-semibold" href="#seasons">
+              See the seasons →
+            </a>
+</div>
+</div>
+<!-- 4 Seasonal Panels -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Spring -->
+<div class="bg-surface p-6 border border-outline-variant/40 flex flex-col justify-between">
+<div>
+<div class="text-label-meta font-label-meta uppercase tracking-widest text-secondary mb-1">March – May</div>
+<h3 class="text-headline-md font-headline-md text-primary mb-3">Spring</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">
+                Migrants follow the Lake Michigan shoreline north, and resident pairs begin courting and building nests.
+              </p>
+</div>
+<div class="pt-6 mt-6 border-t border-outline-variant/20 text-caption-italic font-caption-italic text-xs text-on-surface-variant">
+              Key Focus: Courtship &amp; Lakefront Corridor Flyways
+            </div>
+</div>
+<!-- Summer -->
+<div class="bg-surface p-6 border border-outline-variant/40 flex flex-col justify-between">
+<div>
+<div class="text-label-meta font-label-meta uppercase tracking-widest text-secondary mb-1">June – August</div>
+<h3 class="text-headline-md font-headline-md text-primary mb-3">Summer</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">
+                Chicks hatch and fledge. Young hawks and falcons learn to hunt among the buildings.
+              </p>
+</div>
+<div class="pt-6 mt-6 border-t border-outline-variant/20 text-caption-italic font-caption-italic text-xs text-on-surface-variant">
+              Key Focus: Fledgling Monitoring &amp; Eyrie Activity
+            </div>
+</div>
+<!-- Fall -->
+<div class="bg-surface p-6 border border-outline-variant/40 flex flex-col justify-between">
+<div>
+<div class="text-label-meta font-label-meta uppercase tracking-widest text-secondary mb-1">Sept – November</div>
+<h3 class="text-headline-md font-headline-md text-primary mb-3">Fall</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">
+                Thousands of raptors funnel south along Lake Michigan on migration. It's peak season for hawk watching.
+              </p>
+</div>
+<div class="pt-6 mt-6 border-t border-outline-variant/20 text-caption-italic font-caption-italic text-xs text-on-surface-variant">
+              Key Focus: Broad-winged Hawk Kettles &amp; Hawk Watches
+            </div>
+</div>
+<!-- Winter -->
+<div class="bg-surface p-6 border border-outline-variant/40 flex flex-col justify-between">
+<div>
+<div class="text-label-meta font-label-meta uppercase tracking-widest text-secondary mb-1">Dec – February</div>
+<h3 class="text-headline-md font-headline-md text-primary mb-3">Winter</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">
+                Northern visitors arrive, using city parks, rail yards, and rooftops to ride out the cold.
+              </p>
+</div>
+<div class="pt-6 mt-6 border-t border-outline-variant/20 text-caption-italic font-caption-italic text-xs text-on-surface-variant">
+              Key Focus: Rough-legged Hawks, Snowy Owls &amp; Bald Eagles
+            </div>
+</div>
+</div>
+</div>
+</section>
+<!-- 11. UPCOMING EVENTS -->
+<section class="py-space-xl bg-surface" id="events">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+<div>
+<span class="text-label-meta font-label-meta uppercase tracking-widest text-secondary">Public Field Schedule</span>
+<h2 class="text-headline-lg font-headline-lg text-primary mt-1">Upcoming events</h2>
+</div>
+<div class="mt-4 md:mt-0">
+<a class="inline-flex items-center gap-1 text-label-lg font-label-lg uppercase tracking-wider text-secondary hover:text-on-secondary-container transition-colors font-semibold" href="#events">
+              View all events →
+            </a>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Event 1 -->
+<div class="bg-surface-container-low border border-outline-variant/40 p-6 flex flex-col justify-between hover:border-primary/40 transition-colors">
+<div>
+<div class="flex items-center justify-between text-label-meta font-label-meta uppercase tracking-wider text-secondary mb-3">
+<span>OCTOBER 14, 2024</span>
+<span>FREE · ALL AGES</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-primary mb-2">Fall Hawk Watch at Promontory Point</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant mb-4">
+                Join our ornithologists with high-power spotting scopes as migrating accipiters and falcons funnel along the southern lakefront.
+              </p>
+<div class="text-label-meta font-label-meta text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+                Promontory Point, Burnham Park, Chicago
+              </div>
+</div>
+<div class="mt-6 pt-4 border-t border-outline-variant/30">
+<a class="w-full inline-block text-center py-2 border border-primary text-primary text-label-md font-label-md uppercase tracking-wider hover:bg-surface transition-colors" href="#events">
+                Register
+              </a>
+</div>
+</div>
+<!-- Event 2 -->
+<div class="bg-surface-container-low border border-outline-variant/40 p-6 flex flex-col justify-between hover:border-primary/40 transition-colors">
+<div>
+<div class="flex items-center justify-between text-label-meta font-label-meta uppercase tracking-wider text-secondary mb-3">
+<span>NOVEMBER 02, 2024</span>
+<span>VOLUNTEER TRAINING</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-primary mb-2">Urban Raptor Survey Workshop</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant mb-4">
+                Learn how to locate eyries, log geospatial telemetry notes, and track urban falcon behaviors ahead of the spring census.
+              </p>
+<div class="text-label-meta font-label-meta text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+                Chicago Public Library (Harold Washington Center)
+              </div>
+</div>
+<div class="mt-6 pt-4 border-t border-outline-variant/30">
+<a class="w-full inline-block text-center py-2 border border-primary text-primary text-label-md font-label-md uppercase tracking-wider hover:bg-surface transition-colors" href="#events">
+                Register
+              </a>
+</div>
+</div>
+<!-- Event 3 -->
+<div class="bg-surface-container-low border border-outline-variant/40 p-6 flex flex-col justify-between hover:border-primary/40 transition-colors">
+<div>
+<div class="flex items-center justify-between text-label-meta font-label-meta uppercase tracking-wider text-secondary mb-3">
+<span>DECEMBER 09, 2024</span>
+<span>FAMILY PROGRAM</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-primary mb-2">Winter Owls of Northerly Island</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant mb-4">
+                An evening walking exploration studying wintering Short-eared and Snowy Owls hunting along the city's prairie waterfront.
+              </p>
+<div class="text-label-meta font-label-meta text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+                Northerly Island Visitor Center, Chicago
+              </div>
+</div>
+<div class="mt-6 pt-4 border-t border-outline-variant/30">
+<a class="w-full inline-block text-center py-2 border border-primary text-primary text-label-md font-label-md uppercase tracking-wider hover:bg-surface transition-colors" href="#events">
+                Register
+              </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 12. PARTNERS AND SUPPORT -->
+<section class="py-space-xl bg-surface-container border-t border-outline-variant/40" id="donate">
+<div class="max-w-7xl mx-auto px-margin">
+<!-- Partner Strip -->
+<div class="mb-14 pb-12 border-b border-outline-variant/30">
+<div class="text-center mb-8">
+<span class="text-label-meta font-label-meta uppercase tracking-widest text-secondary font-semibold">Our partners</span>
+<p class="text-caption-italic font-caption-italic text-on-surface-variant mt-1">Collaborating to advance midwestern ornithological stewardship</p>
+</div>
+<div class="flex flex-wrap items-center justify-center gap-10">
+<!-- Wings and Talons Partner Block -->
+<div class="bg-surface px-8 py-4 border border-outline-variant/40 flex items-center space-x-4 shadow-sm">
+<div class="w-10 h-10 bg-primary-container text-surface flex items-center justify-center font-serif text-lg font-bold">
+                W&amp;T
+              </div>
+<div>
+<span class="font-headline-sm text-headline-sm text-primary font-semibold block leading-tight">Wings and Talons</span>
+<span class="text-label-meta font-label-meta text-on-surface-variant uppercase text-[10px]">Raptor Rehabilitation &amp; Education Partner</span>
+</div>
+</div>
+<!-- Midwest Avian Network -->
+<div class="bg-surface/60 px-8 py-4 border border-outline-variant/30 flex items-center space-x-4">
+<div class="w-10 h-10 bg-surface-container-highest text-primary flex items-center justify-center font-serif text-base font-bold">
+                IL
+              </div>
+<div>
+<span class="font-headline-sm text-headline-sm text-primary/80 font-semibold block leading-tight">Midwest Ornithological Consortium</span>
+<span class="text-label-meta font-label-meta text-on-surface-variant uppercase text-[10px]">Regional Research Network</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Donate Block with Verbatim Impact Tiers -->
+<div class="max-w-4xl mx-auto bg-surface p-8 lg:p-12 archival-double-border text-center">
+<span class="text-label-meta font-label-meta uppercase tracking-widest text-secondary font-semibold">Civic Support &amp; Philanthropy</span>
+<h2 class="text-headline-lg font-headline-lg text-primary mt-1 mb-3">Help raptors thrive in the city</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-2xl mx-auto leading-relaxed mb-8">
+            Your gift funds classroom programs, community science, and research that keeps urban raptors safe.
+          </p>
+<!-- Impact Tiers -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8 text-left">
+<div class="p-5 bg-surface-container-low border border-outline-variant/30">
+<span class="text-headline-md font-headline-md text-secondary block font-bold">$25</span>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1">Provides classroom materials for one class</p>
+</div>
+<div class="p-5 bg-surface-container-low border border-outline-variant/30">
+<span class="text-headline-md font-headline-md text-secondary block font-bold">$75</span>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1">Trains a new survey volunteer</p>
+</div>
+<div class="p-5 bg-surface-container-low border border-outline-variant/30">
+<span class="text-headline-md font-headline-md text-secondary block font-bold">$250</span>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1">Sponsors a live raptor school visit</p>
+</div>
+</div>
+<div class="inline-flex flex-col items-center">
+<a class="px-8 py-3.5 bg-primary-container text-surface text-label-lg font-label-lg uppercase tracking-wider hover:bg-surface-tint shadow-sm transition-all duration-150" href="#donate">
+              Donate to the Society
+            </a>
+<span class="text-caption-italic font-caption-italic text-xs text-on-surface-variant mt-3">
+              Registered 501(c)(3) Non-Profit Organization · Tax-deductible to extent allowed by law
+            </span>
+</div>
+</div>
+</div>
+</section>
+<!-- 13. NEWSLETTER BAND -->
+<section class="py-12 bg-surface-container-low border-t border-outline-variant/30">
+<div class="max-w-4xl mx-auto px-margin text-center">
+<span class="text-label-meta font-label-meta uppercase tracking-widest text-secondary font-semibold">Ornithological Dispatch</span>
+<h2 class="text-headline-md font-headline-md text-primary mt-1">Stay in the loop</h2>
+<p class="text-body-md font-body-md text-on-surface-variant mt-2 mb-6">
+          Field notes, survey updates, and event news, delivered monthly.
+        </p>
+<form class="flex flex-col sm:flex-row gap-3 max-w-lg mx-auto" onsubmit="event.preventDefault();">
+<input class="flex-1 px-4 py-2.5 bg-surface border border-outline-variant text-on-surface text-body-sm font-body-sm focus:border-secondary focus:ring-1 focus:ring-secondary rounded-none" placeholder="Enter your email address" required="" type="email"/>
+<button class="px-6 py-2.5 bg-primary-container text-surface text-label-lg font-label-lg uppercase tracking-wider hover:bg-surface-tint transition-all" type="submit">
+            Subscribe
+          </button>
+</form>
+</div>
+</section>
+</main>
+<!-- 13. FOOTER (Shared Footer Component Verbatim Structure & Injected Styles) -->
+<footer class="bg-surface-container border-t border-outline-variant/40">
+<div class="w-full max-w-7xl mx-auto px-margin py-space-xl">
+<!-- Upper Section: 4 Distinct Columns -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 pb-12 border-b border-outline-variant/30">
+<!-- Column 1: Learn -->
+<div>
+<h4 class="text-label-md font-label-md uppercase tracking-wider text-primary font-semibold mb-4">Learn</h4>
+<ul class="space-y-2.5 text-body-sm font-body-sm">
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#meet-the-raptors">What Is a Raptor?</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#meet-the-raptors">Raptor Field Guide</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#seasons">Seasons of Urban Raptors</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#where-to-watch">Where to Watch</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#expert-voices">Expert Voices</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#contributors">Contributors</a></li>
+</ul>
+</div>
+<!-- Column 2: Educators -->
+<div>
+<h4 class="text-label-md font-label-md uppercase tracking-wider text-primary font-semibold mb-4">Educators</h4>
+<ul class="space-y-2.5 text-body-sm font-body-sm">
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#educators">Classroom Resources</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#educators">Live Raptor Programs</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#educators">Field Trips</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#educators">Kids' Corner</a></li>
+</ul>
+</div>
+<!-- Column 3: Act -->
+<div>
+<h4 class="text-label-md font-label-md uppercase tracking-wider text-primary font-semibold mb-4">Act</h4>
+<ul class="space-y-2.5 text-body-sm font-body-sm">
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#survey">Urban Raptor Survey</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#survey">Volunteer</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#membership">Membership</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#donate">Donate</a></li>
+</ul>
+</div>
+<!-- Column 4: Organization -->
+<div>
+<h4 class="text-label-md font-label-md uppercase tracking-wider text-primary font-semibold mb-4">Organization</h4>
+<ul class="space-y-2.5 text-body-sm font-body-sm">
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#about">About</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#team">Team</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#partners">Partners</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#news">News</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#contact">Contact</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#annual-reports">Annual Reports</a></li>
+</ul>
+</div>
+</div>
+<!-- Lower Section: Branding, Legal, Social & Contact Details -->
+<div class="pt-8 flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6">
+<div>
+<span class="text-headline-md font-headline-md text-primary italic block">Urban Raptor Society</span>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1 max-w-xl">
+            P.O. Box 999, Chicago, IL 60601 · info@urbanraptorsociety.org · media@urbanraptorsociety.org
+          </p>
+<p class="text-caption-italic font-caption-italic text-on-surface-variant mt-1 text-xs">
+            © 2024 Urban Raptor Society. Registered 501(c)(3) Non-Profit Organization. EIN: 12-345678. Dedicated to urban biodiversity research, ornithological stewardship, and civic raptor conservation.
+          </p>
+</div>
+<!-- Social Handles & Status -->
+<div class="flex flex-col items-start lg:items-end gap-2">
+<div class="flex items-center space-x-4 text-label-md font-label-md text-primary font-semibold">
+<span class="text-secondary font-label-meta uppercase tracking-wider">Social:</span>
+<a class="hover:text-secondary transition-colors" href="https://instagram.com" rel="noopener noreferrer" target="_blank">@urbanraptorsociety</a>
+</div>
+<div class="flex items-center space-x-4 text-caption-italic font-caption-italic text-xs text-on-surface-variant">
+<a class="hover:underline" href="#privacy">Privacy Policy</a>
+<span>·</span>
+<a class="hover:underline" href="#accessibility">Accessibility Statement</a>
+</div>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
